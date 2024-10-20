@@ -18,4 +18,4 @@
     - [chart.js](https://www.chartjs.org/)
 
 ## About this project
-The project is used to visualize data using charts and graphs with configuration values such as chart type and unit. Configuration objects are abstracted to ensure easy development
+The project is used to visualize data using charts and graphs with configuration values such as chart type and unit. Configuration objects used by underlying packages are abstracted to ensure easy development.
