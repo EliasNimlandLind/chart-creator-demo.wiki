@@ -1,4 +1,4 @@
-# chart creator
+# Chart Creator
 
 ## Features
 
