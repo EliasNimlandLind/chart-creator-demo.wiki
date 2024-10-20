@@ -1,6 +1,6 @@
 # chart creator
 
-## Features:
+## Features
 
 - Responsive
 - Made for the web
