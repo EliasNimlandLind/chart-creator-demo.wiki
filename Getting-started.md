@@ -4,9 +4,6 @@
 - Node.js
     - chart.js
 
-## Responsive design 
-Responsive design is accomplished by placing each chart in a seperate div with the display property set to `flex`.
-
 ## Code sample
 ```javascript
 const datasets = [
